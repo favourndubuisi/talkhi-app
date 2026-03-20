@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TalkHI",
+    "slug": "talkhi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "talkhi",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.favour.talkhi",
+      "versionCode": 1
+    },
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2477f11b-de0e-4ef7-823e-d713c326061e"
+      }
+    }
+  }
+}

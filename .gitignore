@@ -1,0 +1,11 @@
+node_modules
+.expo
+.vscode
+build
+android
+ios
+*.aab
+*.apk
+*.zip
+dist
+.env
